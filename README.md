@@ -1,102 +1,123 @@
 <div align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,55:164e63,100:0f766e&height=220&section=header&text=Rishabh%20Kumar&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Engineering%20useful%20software%2C%20one%20problem%20at%20a%20time&descSize=15&descAlignY=58"
-    width="100%"
-    alt="Rishabh Kumar — Engineering useful software, one problem at a time"
-  />
-  <p>
-    <a href="https://www.jiit.ac.in/"><img src="https://img.shields.io/badge/JIIT-Computer%20Science-164e63?style=flat-square" alt="JIIT Computer Science" /></a>
-    <img src="https://img.shields.io/badge/Building-Web%20%26%20AI%20projects-0f766e?style=flat-square" alt="Building web and AI projects" />
-    <a href="mailto:rishabhpandit172@gmail.com"><img src="https://img.shields.io/badge/Contact-Email-334155?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  </p>
-  <p>
-    <a href="https://github.com/Rishabhkt00?tab=repositories">Projects</a> ·
-    <a href="https://github.com/Rishabhkt00">GitHub</a> ·
-    <a href="mailto:rishabhpandit172@gmail.com">Get in touch</a>
-  </p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:172033,55:155e75,100:0f766e&height=190&section=header&text=Rishabh%20Kumar&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Curious%20about%20how%20things%20work.%20Here%20to%20build%20better%20ones.&descSize=14&descAlignY=60" width="100%" alt="Rishabh Kumar — Curious about how things work. Here to build better ones." />
+
+**CSE undergraduate at JIIT · India**
+
+[![GitHub](https://img.shields.io/badge/GitHub-Rishabhkt00-181717?style=flat-square&logo=github)](https://github.com/Rishabhkt00)
+[![Email](https://img.shields.io/badge/Email-Say%20hello-0f766e?style=flat-square&logo=gmail&logoColor=white)](mailto:rishabhpandit172@gmail.com)
+
 </div>
 
 ---
 
-## Hey, I'm Rishabh. 👋
+## A little about me
 
-I'm a **Computer Science undergraduate at Jaypee Institute of Information Technology (JIIT)**, interested in building software that solves problems outside the code editor.
+Hey, I'm **Rishabh**.
 
-I’m especially drawn to the space where **software engineering, AI, and product thinking** overlap. I like starting with a real workflow, figuring out what makes it frustrating, and then building something that makes it clearer or easier to use.
+I'm a Computer Science student at **Jaypee Institute of Information Technology (JIIT)**. I'm still early in the journey, and I like it that way: there's a lot to learn, and the best way I've found to learn is to build things, pull them apart, and understand why they work.
 
-That usually means caring about the unglamorous details too: what happens when input is messy, when a user makes a mistake, when a device behaves differently, or when a feature needs to be trusted.
+I'm interested in more than writing code. I enjoy looking at a real-world problem, understanding the people and process around it, and figuring out where software can make things simpler. The technical side matters; so does whether the thing is actually useful once someone starts using it.
 
-**My default question is:** *Can technology make this simpler for the person on the other side of the screen?*
+I tend to gravitate towards projects that connect **software, practical problem-solving, and product thinking**. Lately, that has meant web development and exploring applied AI.
 
-## Selected work
+## Things I've been building
+
+### 💊 Dawa Parchi — दवा पर्ची
+**A clearer way for pharmacies to communicate medicine instructions.**
+
+A voice-first, client-side label generator for Indian pharmacies. A pharmacist can speak or type instructions in Hindi, Hinglish, or English; the app turns that input into a structured label that can be reviewed and printed.
+
+What makes this project important to me is the workflow behind it:
+- The app structures what the pharmacist says; **it does not diagnose, prescribe, or suggest doses**.
+- Every field can be reviewed and corrected. The pharmacist must confirm the information before a label is generated.
+- Missing details stay missing instead of being guessed.
+- It works without a backend or cloud API, and supports thermal-label layouts.
+
+**Built with:** React · TypeScript · Vite · Web Speech API · Vitest · Playwright · Docker
+
+[**Try the live app ↗**](https://dawa-parchi.vercel.app/) &nbsp;·&nbsp; [**Explore the code ↗**](https://github.com/Rishabhkt00/dawa-parchi)
+
+---
+
+### 🔬 Newton's Rings Virtual Lab
+**Making a physics concept easier to see and explore.**
+
+An interactive browser-based simulator built as a Physics PBL project. It takes the Newton's rings interference experiment out of a static diagram and gives learners a visual way to explore the concept.
+
+**Built with:** React · TypeScript · Vite · Tailwind CSS
+
+[**Open the simulator ↗**](https://newtons-ring-simulator-bice.vercel.app/) &nbsp;·&nbsp; [**Explore the code ↗**](https://github.com/Rishabhkt00/NewtonsRingSimulator)
+
+---
+
+### 🏗️ UltraStones Concrete
+**A website for a business with real customers, not a placeholder brand.**
+
+A responsive website for UltraStones Concrete Pvt. Ltd., a ready-mix concrete business in Ghaziabad. The project focuses on presenting the business clearly and making it easy for prospective customers to get in touch.
+
+Includes responsive layouts, business information, contact actions, WhatsApp integration, and SEO-oriented page structure.
+
+**Built with:** HTML · CSS · JavaScript
+
+[**Explore the project ↗**](https://github.com/Rishabhkt00/ultrastones-concrete)
+
+---
+
+## A milestone I'm proud of
+
+### Jaypee Agentic AI Hackathon · JIIT-128
+
+My team placed **11th among approximately 400 teams in Round 1**, earning a place in the final round.
+
+It was a good reminder that building something under constraints is as much about understanding the problem and working well as a team as it is about the technology.
+
+## What I'm learning and exploring
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>💊 Dawa Parchi · दवा पर्ची</h3>
-      <p><strong>Making medicine instructions easier to understand.</strong></p>
-      <p>A client-side label generator for Indian pharmacies. A pharmacist can speak or type instructions in Hindi, Hinglish, or English; the app structures them into a clear label for 58 mm / 80 mm thermal printing.</p>
-      <p><strong>The detail I care about:</strong> it does not prescribe, recommend, or invent doses. Parsed fields retain their provenance, missing information stays missing, and the pharmacist must review and confirm the label before it can be generated.</p>
-      <p><a href="https://dawa-parchi.vercel.app/">Live demo ↗</a> · <a href="https://github.com/Rishabhkt00/dawa-parchi">Code &amp; architecture ↗</a></p>
-      <p><sub>React · TypeScript · Vite · Web Speech API · Vitest · Playwright · Docker</sub></p>
+
+**Building**
+
+- React and TypeScript
+- JavaScript, HTML and CSS
+- Responsive, user-facing web apps
+- Testing and maintainable workflows
+- Git, GitHub and Docker
+
     </td>
     <td width="50%" valign="top">
-      <h3>🔬 Newton's Rings Virtual Lab</h3>
-      <p><strong>Turning a physics experiment into something interactive.</strong></p>
-      <p>A browser-based virtual lab for exploring the Newton's rings interference experiment. Built as a Physics PBL project, with an emphasis on making the underlying concept easier to see and interact with.</p>
-      <p><a href="https://newtons-ring-simulator-bice.vercel.app/">Live demo ↗</a> · <a href="https://github.com/Rishabhkt00/NewtonsRingSimulator">Source code ↗</a></p>
-      <p><sub>React · TypeScript · Vite · Tailwind CSS</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🏗️ UltraStones Concrete</h3>
-      <p><strong>A web presence for a real-world business.</strong></p>
-      <p>A responsive marketing website for UltraStones Concrete Pvt. Ltd., a ready-mix concrete business in Ghaziabad. Includes practical customer actions such as calling, WhatsApp contact, and quote requests, alongside SEO-focused page structure.</p>
-      <p><a href="https://github.com/Rishabhkt00/ultrastones-concrete">Explore the project ↗</a></p>
-      <p><sub>HTML · CSS · JavaScript · Responsive design · SEO</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧩 Smaller experiments</h3>
-      <p>I also use small projects to test ideas, learn new tools, and get more comfortable taking something from a blank page to a working result.</p>
-      <p>There is coursework and experimentation in the mix too. I’m keeping the profile focused on projects with enough substance to show how I approach building.</p>
-      <p><a href="https://github.com/Rishabhkt00?tab=repositories">Browse all repositories ↗</a></p>
+
+**Exploring**
+
+- Agentic AI and practical AI applications
+- How software products are designed and adopted
+- Stronger programming and computer science fundamentals
+- Turning rough ideas into usable tools
+
     </td>
   </tr>
 </table>
 
-## A milestone outside the editor
+## A few things I care about
 
-### Jaypee Agentic AI Hackathon · JIIT-128
+- **Understand the problem before picking the technology.** A clever implementation is not much use if it solves the wrong problem.
+- **Make software understandable.** Interfaces should reduce confusion, not add another thing to figure out.
+- **Don't let the system guess when it matters.** Good defaults are useful; silent assumptions can be dangerous.
+- **Learn by building.** I would rather make a small thing, test it, and improve it than just collect tutorials.
 
-My team placed **11th among approximately 400 teams in Round 1** and advanced to the final round.
+## Let's connect
 
-The experience was a great exercise in breaking down an open-ended problem, making decisions as a team, and turning an idea into something we could actually demonstrate.
-
-## Tools I use
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind,vite,docker,git,github&perline=5" alt="React, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Vite, Docker, Git and GitHub" />
-</p>
-
-**Also used:** Vitest · Playwright · Web Speech API · browser print workflows
-
-**Currently exploring:** Agentic AI · thoughtful product engineering · software architecture · reliable user-facing workflows
-
-## A little about how I build
-
-- **Understand the workflow before choosing the stack.** The problem should shape the implementation, not the other way around.
-- **Make the important things obvious.** Good software should guide people, not make them guess.
-- **Treat edge cases as part of the product.** Testing, validation, and clear failure states are not afterthoughts.
-- **Prefer useful over impressive.** A small tool that genuinely helps someone is worth building.
-
-## Say hello
-
-<a href="mailto:rishabhpandit172@gmail.com"><img src="https://img.shields.io/badge/Email-rishabhpandit172%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Rishabh" /></a>
-<a href="https://github.com/Rishabhkt00"><img src="https://img.shields.io/badge/GitHub-Rishabhkt00-181717?style=for-the-badge&logo=github" alt="GitHub profile" /></a>
-
----
+I'm always happy to talk about interesting projects, practical uses of AI, product ideas, or simply how something works under the hood.
 
 <div align="center">
-  <em>Curious by default. Practical by design. Always building.</em>
+
+[![Email](https://img.shields.io/badge/Email-rishabhpandit172%40gmail.com-0f766e?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rishabhpandit172@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Find%20my%20work-24292e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rishabhkt00)
+
+<br/>
+
+*Still learning. Still curious. Building along the way.*
+
 </div>
