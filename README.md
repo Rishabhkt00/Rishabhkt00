@@ -6,6 +6,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-Rishabhkt00-181717?style=flat-square&logo=github)](https://github.com/Rishabhkt00)
 [![Email](https://img.shields.io/badge/Email-Say%20hello-0f766e?style=flat-square&logo=gmail&logoColor=white)](mailto:rishabhpandit172@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rishabhkt00/)
 
 </div>
 
@@ -66,11 +67,11 @@ Includes responsive layouts, business information, contact actions, WhatsApp int
 
 ## A milestone I'm proud of
 
-### Jaypee Agentic AI Hackathon · JIIT-128
+### JAI 2026 · Jaypee Agentic AI International Summit
 
-My team placed **11th among approximately 400 teams in Round 1**, earning a place in the final round.
+With **Team PARASYTE**, I took part in the Agentic AI in Healthcare track at JIIT. We first ranked **11th among approximately 400 participating teams** in the shortlist, then went on to finish **5th in the final event**.
 
-It was a good reminder that building something under constraints is as much about understanding the problem and working well as a team as it is about the technology.
+The experience pushed us to get comfortable with an unfamiliar problem, explore how agentic AI could be applied in a healthcare context, make technical decisions under time pressure, and work through ideas as a team. More than the placement, I value how much I learned by building and presenting under real constraints.
 
 ## What I'm learning and exploring
 
@@ -115,6 +116,7 @@ I'm always happy to talk about interesting projects, practical uses of AI, produ
 
 [![Email](https://img.shields.io/badge/Email-rishabhpandit172%40gmail.com-0f766e?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rishabhpandit172@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Find%20my%20work-24292e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rishabhkt00)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rishabhkt00/)
 
 <br/>
 
