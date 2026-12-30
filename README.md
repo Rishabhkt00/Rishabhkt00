@@ -28,7 +28,7 @@
 ```yaml
 developer:
   handle: "@Rishabhkt00"
-  name: "Your Name Here"              # ← update with your display name
+  name: "Rishabh Kumar"
   focus: "Practical web apps & interactive tools"
   currently_building: "dawa-parchi & clean web experiences"
   fun_fact: "I like turning everyday ideas into zero-friction browser tools."
@@ -38,7 +38,7 @@ developer:
 - 🔭 **Building:** Client-side web apps, interactive simulators, and business websites
 - 🌱 **Exploring:** TypeScript architecture, UI/UX polish, and containerized workflows
 - 💡 **Philosophy:** Ship simple, fast tools that just work
-- 📫 **Reach me:** `your-email@example.com` *(placeholder — update in README)*
+- 📫 **Reach me:** [rishabhpandit172@gmail.com](mailto:rishabhpandit172@gmail.com)
 
 ---
 
@@ -130,15 +130,11 @@ developer:
 
 <div align="center">
 
-<!-- Replace the placeholder links below with your real profiles -->
-<a href="https://linkedin.com/in/your-username">
-  <img src="https://img.shields.io/badge/LinkedIn-Update_Link-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn placeholder" />
+<a href="https://linkedin.com/in/Rishabhkt00">
+  <img src="https://img.shields.io/badge/LinkedIn-Rishabhkt00-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
-<a href="mailto:your-email@example.com">
-  <img src="https://img.shields.io/badge/Email-Update_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email placeholder" />
-</a>
-<a href="https://your-portfolio.example.com">
-  <img src="https://img.shields.io/badge/Portfolio-Update_URL-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio placeholder" />
+<a href="mailto:rishabhpandit172@gmail.com">
+  <img src="https://img.shields.io/badge/Email-rishabhpandit172%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 
 </div>
